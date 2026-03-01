@@ -1,0 +1,11 @@
+#BEGIN REMOVE PHP
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+#END REMOVE PHP
+#BEGIN ERRORS
+ErrorDocument 404 /404.php
+ErrorDocument 500 /404.php
+#END ERRORS
+php_value upload_max_filesize  500mb
+php_value post_max_size 600mb

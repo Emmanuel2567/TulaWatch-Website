@@ -1,0 +1,97 @@
+/* General page styles */
+body {
+    background: #0A2239;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+/* Common container styling for both register & payment pages */
+.form-container,
+.payment-container {
+    max-width: 500px;
+    margin: auto;
+    background: #151f30;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Common heading */
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Label styles */
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+/* Input & select fields */
+input,
+select {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.3rem;
+    border-radius: 6px;
+    border: none;
+}
+
+/* Submit buttons */
+button,
+.btn-pay {
+    background: #ff3c00;
+    color: white;
+    padding: 1rem;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+.btn-pay:hover {
+    background: #e03300;
+}
+
+/* Plan & payment detail display */
+.details,
+.plan-summary {
+    margin-bottom: 1.5rem;
+}
+
+.details p,
+.plan-summary p {
+    margin: 0.4rem 0;
+}
+
+/* Success and error messages */
+.error {
+    color: #ff6666;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.success {
+    color: #00ff99;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* WhatsApp support button (if needed) */
+.whatsapp-btn {
+    margin-top: 1rem;
+    display: block;
+    text-align: center;
+    background: #25D366;
+    color: white;
+    padding: 0.8rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}

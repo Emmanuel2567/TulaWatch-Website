@@ -1,0 +1,68 @@
+/*custom*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Rubik:ital,wght@0,300;0,400;0,500;1,400&display=swap");
+
+/*==============================
+  Mukisa Visuals Overides
+==============================*/
+.genre__value {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 3;
+  transition: 0.5s;
+  pointer-events: none;
+  height: 30px;
+  width: auto;
+  padding: 0 12px;
+  border-radius: 10px;
+  background-color: rgba(21,31,48,0.75);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.livetv__value {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 3;
+  transition: 0.5s;
+  pointer-events: none;
+  height: 30px;
+  width: auto;
+  padding: 0 12px;
+  border-radius: 10px;
+  background-color: #eb5757;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.live__status {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 3;
+  pointer-events: none;
+  height: 24px;
+  width: auto;
+  padding: 0 10px;
+  border-radius: 10px;
+  background-color: #eb5757;
+  color: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 500;
+}

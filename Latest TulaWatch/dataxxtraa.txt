@@ -1,0 +1,7 @@
+Amount 2000
+Phone 256758177702
+ref 3fac2f2b-cbe0-4d4f-98e1-d55fad14e58e
+tra 11_tws0_11
+mess 
+pay Fail
+err Something went wrong: ERROR 300 USER SHOULD DIAL AGAIN IN A MINUTE
